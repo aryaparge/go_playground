@@ -1,5 +1,10 @@
 package main
 
+/* NOTES:
+/ string always lowercase
+/ data types in Go: int, string, bool, float64
+*/
+
 import "fmt"
 
 func main() {
@@ -12,4 +17,10 @@ func main() {
 	card = "Five of Diamonds"
 
 	fmt.Println("New card :", card)
+
+	fmt.Println("Function called, new card: ", newCard())
+}
+
+func newCard() string{
+	return "Seven of Clubs"
 }
