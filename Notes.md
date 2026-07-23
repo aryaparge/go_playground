@@ -5,6 +5,7 @@
 - Slice: dynamic length
 - Unused variable doesnt let program compile
 - All dependencies must be run with file.
+- Use an _ when a variable that needs to be declared but we do not want to use.
 
 
 *The GO Approach*
