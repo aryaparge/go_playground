@@ -24,6 +24,11 @@ func main() {
 	fmt.Println("\nRemaining deck:")
 	remainingDeck.print()
 
+	cards.saveToFile("deck")
+
+	newCards := newDeckFromFile("deck")
+	fmt.Println(newCards)
+
 }
 
 func newCard() string {
