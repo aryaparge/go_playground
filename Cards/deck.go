@@ -2,8 +2,10 @@ package main
 
 import (
 	"fmt"
+	"math/rand"
 	"os"
 	"strings"
+	"time"
 )
 
 //Create a new type of Deck -> a Slice of strings.
@@ -54,4 +56,14 @@ func newDeckFromFile(filename string) deck {
 
 	s := strings.Split(string(bs), ",")
 	return deck(s)
+}
+
+func (d deck) shuffle() {
+	source := rand.NewSource(time.Now().UnixNano())
+	r := rand.New(source)
+	for i := range d {
+		j := r.Intn(len(d) - 1)
+		d[i], d[j] = d[j], d[i]
+	}
+	d.print()
 }

@@ -7,6 +7,7 @@
 - All dependencies must be run with file.
 - Use a _ when a variable that needs to be declared but we do not want to use.
 - byte slice -> String of characters.
+- rand.Intn is a pseudo random generator
 
 
 *The GO Approach*

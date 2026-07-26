@@ -29,6 +29,8 @@ func main() {
 	newCards := newDeckFromFile("deck")
 	fmt.Println(newCards)
 
+	cards.shuffle()
+
 }
 
 func newCard() string {
